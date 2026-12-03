@@ -1,0 +1,40 @@
+# EXPENSE TRACKER & FINANCIAL MANAGEMENT SYSTEM — FLOW DESCRIPTION
+
+START
+  |
+  v
+Initialize income and expense arrays, counters, and monthly budget
+  |
+  v
+Display main menu
+  |
+  v
+Read menu choice
+  |
+  +--> 1: Add income (enter source and amount, validate amount) -----+
+  +--> 2: Add expense (enter category and amount, validate amount) --+
+  +--> 3: View all income and expense records -----------------------+
+  +--> 4: Calculate and display total income, expenses and balance --+
+  +--> 5: Set monthly budget ----------------------------------------+
+  +--> 6: Generate financial report and check budget status ---------+
+  +--> 0: Exit program
+  +--> Other: Display invalid-choice message
+                                                                      |
+                                                                      v
+                                                        Is choice 0?
+                                                         /       
+                                                       No         Yes
+                                                       |           |
+                                                       v           v
+                                                Display Menu      END
+
+Key validation decisions:
+- Reject non-numeric menu choices.
+- Reject zero and negative income, expense, and budget amounts.
+- Display an error message for invalid menu options.
+- Do not exceed the maximum capacity of 100 income or expense records.
+- Display a warning when total expenses exceed the monthly budget.
+
+Data handling:
+- Income and expense records are stored in arrays during program execution.
+- Records are not permanently saved after the program closes.
